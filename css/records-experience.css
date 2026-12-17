@@ -1,0 +1,28 @@
+/* 기록 찾기와 경과 읽기: 기존 표와 가는 구분선을 유지한다. */
+.record-search { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; }
+.record-search label { grid-column: 1 / -1; font-size: 14px; }
+.record-search p { grid-column: 1 / -1; margin: 0; font-size: 12.5px; line-height: 1.6; color: var(--meta); }
+.record-results-tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 20px; min-height: 52px; font-size: 14px; color: var(--meta); }
+.record-results-tools p { margin: 0; }
+.record-results-tools button { min-height: 44px; padding: 0; border: 0; background: none; color: var(--sub); cursor: pointer; text-decoration: underline; text-underline-offset: 4px; }
+.rec-id { display: block; margin-top: 3px; font-size: 12px; color: var(--meta); }
+.timeline-years { margin: 0 0 24px; font-size: 14px; line-height: 1.7; }
+.timeline-years > div { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px; margin-top: 8px; }
+.timeline-years a { display: inline-flex; align-items: center; min-height: 36px; text-underline-offset: 4px; }
+.timeline-years > div > span { color: var(--meta); }
+.timeline-recent { font-weight: 600; }
+.tl-year { scroll-margin-top: 24px; }
+.tl-plan-label { display: block; margin-bottom: 4px; font-size: 12.5px; font-weight: 600; color: var(--sub); }
+.tl-source-note { display: block; margin-top: 6px; font-size: 12.5px; line-height: 1.6; color: var(--meta); }
+.tl-row.is-planned .tl-text { color: var(--sub-soft); }
+@media (max-width: 767px) {
+  .record-search button { padding-inline: 14px; }
+  .rec-id { display: inline; margin-left: 8px; }
+  .record-row--simple { grid-template-areas: "mode mode" "title title" "from from"; }
+  .record-row--simple .rec-mode { text-align: left; }
+}
+.record-modes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 24px; margin: 18px 0 0; font-size: 13px; line-height: 1.6; color: var(--sub); }
+.record-modes div { display: flex; gap: 8px; }
+.record-modes dt { flex: none; min-width: 4.5em; font-weight: 700; color: var(--ink); }
+.record-modes dd { margin: 0; }
+@media (max-width: 767px) { .record-modes { grid-template-columns: 1fr; font-size: 12.5px; } }
